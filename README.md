@@ -19,7 +19,7 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-The program is deterministic: every run writes the same 970-character entry.
+The program is deterministic: every run writes the same 996-character entry.
 
 ## The recipe at a glance
 
